@@ -1,0 +1,15 @@
+#!/bin/bash
+
+#Math calculation
+
+x=10
+y=2
+
+let mul=$x*$y
+echo "$mul"
+
+let sum=$x+$y
+echo "$sum"
+
+let diff=$x-$y
+echo "$diff"
